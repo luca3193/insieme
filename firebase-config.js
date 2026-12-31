@@ -3,7 +3,7 @@
 window.INsiemeFirebase = {
   apiKey: "AIzaSyCjiESFPdWznwk4-GQkPh1ere5T4d1Jslw",
   authDomain: "insieme-luca.firebaseapp.com",
-  databaseURL: "INSERISCI_QUI_L'URL_DEL_REALTIME_DATABASE",
+  databaseURL: "https://insieme-luca-default-rtdb.europe-west1.firebasedatabase.app",
   projectId: "insieme-luca",
   storageBucket: "insieme-luca.firebasestorage.app",
   messagingSenderId: "1004820909214",
