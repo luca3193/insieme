@@ -1,4 +1,4 @@
-const CACHE='insieme-v15';
+const CACHE='insieme-v16';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./assets/icon.svg','./assets/apple-touch-icon-final.png','./assets/apple-touch-icon-verified.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('insieme-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
